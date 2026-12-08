@@ -30,8 +30,8 @@ A dialog with a large live preview on the left and the controls on the right. Dr
 ## Install
 
 1. Download `PolyscapeStudio-<version>-Installer.zip` from the [latest release](https://github.com/Claxon/polyscape-studio/releases/latest) and unzip it.
-2. Double-click **Install Polyscape Studio.cmd**.
-3. Restart Photoshop.
+2. Quit Photoshop, then double-click **Install Polyscape Studio.cmd**.
+3. Start Photoshop.
 
 Requires Photoshop 2023 (24.4) or later on Windows, signed in to Creative Cloud. Uninstall with **Uninstall Polyscape Studio.cmd**.
 

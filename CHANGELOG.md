@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- **Updates itself with Nova Updater.** Installing registers the plugin with Nova Updater, the Nova Reaction tray app that keeps apps up to date, and installs Nova Updater too if this computer hasn't got it. Nova Updater then installs each new version of the plugin by itself; Photoshop picks it up the next time it starts. Uninstalling stops it.
+- **Photoshop loads the version you installed.** Installing over an earlier version could leave both in Photoshop's plugin list, and Photoshop then sometimes loaded the old one. The installer now retires every other version. Photoshop has to be closed for that, so if it is open the installer waits for it to close.
+- The installer asks nothing, so it can run hidden, and running it again over an installed version is fine.
+
 ## 1.0.0
 
 First public release.

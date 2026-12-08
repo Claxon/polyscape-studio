@@ -16,8 +16,8 @@ The plugin never changes your existing layers. **Apply** and **OK** add the resu
 ## Installing and uninstalling
 
 1. Download `PolyscapeStudio-<version>-Installer.zip` from the [releases page](https://github.com/Claxon/polyscape-studio/releases) and unzip it anywhere.
-2. Double-click **Install Polyscape Studio.cmd**. It installs the plugin with Adobe's own plugin installer.
-3. Restart Photoshop.
+2. Quit Photoshop, then double-click **Install Polyscape Studio.cmd**. It installs the plugin with Adobe's own plugin installer (if Photoshop is still open it waits for it to close), and installs Nova Updater, which then keeps the plugin up to date.
+3. Start Photoshop.
 
 To update, install the newer version the same way. To remove the plugin, run **Uninstall Polyscape Studio.cmd** and restart Photoshop.
 

@@ -44,8 +44,8 @@ jobs:
           $notes = @(
             '## Install'
             "1. Download **PolyscapeStudio-$version-Installer.zip** and unzip it."
-            '2. Double-click **Install Polyscape Studio.cmd**.'
-            '3. Restart Photoshop, then open **Plugins › Polyscape Studio › Open Polyscape Studio…**'
+            '2. Quit Photoshop, then double-click **Install Polyscape Studio.cmd**.'
+            '3. Start Photoshop and open **Plugins › Polyscape Studio › Open Polyscape Studio…**'
             ''
             '`PolyscapeStudio.ccx` is the raw plugin package if you prefer Adobe''s own installer. See the [user guide](https://github.com/${{ github.repository }}/blob/main/docs/user-guide.md) for everything else.'
             ''
